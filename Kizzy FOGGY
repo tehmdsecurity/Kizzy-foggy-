@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KIZZY FOGGY - Tutorials</title>
+<style>
+body{margin:0;font-family:Arial;background:#0f0f12;color:#fff;text-align:center}
+header{padding:25px 15px;background:#17171d}
+h1{margin:5px 0;font-size:32px;letter-spacing:2px}
+.sub{color:#00e676;font-weight:bold}
+.btn{display:inline-block;margin:6px;padding:13px 18px;border-radius:30px;text-decoration:none;font-weight:bold;color:#fff}
+.card{background:#1c1c22;margin:18px;padding:20px;border-radius:18px;text-align:left}
+.card h2{margin:0 0 12px;font-size:21px}
+.step{background:#26262f;padding:14px;border-radius:12px;margin:10px 0;line-height:1.5}
+.download{display:block;margin:20px;padding:18px;background:#ff6d00;color:#fff;border-radius:14px;text-decoration:none;font-size:20px;font-weight:bold}
+small{color:#ddd}
+</style>
+</head>
+<body>
+
+<header>
+<div>💚👑💚👑💚</div>
+<h1>KIZZY FOGGY</h1>
+<p class="sub">✨ Cyber & Tech Tutorials ✨</p>
+
+<a class="btn" style="background:#00c853" href="https://whatsapp.com/channel/0029VbExLK0Fsn0bEGY5Xk1P">📢 WHATSAPP CHANNEL</a>
+<a class="btn" style="background:#ff0000" href="https://youtube.com/@itskizzyfoggy">▶️ YOUTUBE</a>
+<a class="btn" style="background:#229ed9" href="https://t.me/itskizzyfoggy">💙 TELEGRAM</a>
+<a class="btn" style="background:#1877f2" href="https://www.facebook.com/profile.php?id=61575168694911">👍 FACEBOOK</a>
+
+<div class="btn" style="background:#e53935">💳 LIPA NAMBA: 328377955<br><small>JOHARI IDDI SAID - Airtel Money</small></div>
+</header>
+
+<div class="card">
+<h2>📱 Tutorial 1: Jinsi ya Ku-Import File</h2>
+<div class="step"><b>Step 1:</b> Download APK hapa chini, kisha i-install</div>
+<div class="step"><b>Step 2:</b> Fungua App</div>
+<div class="step"><b>Step 3:</b> Gusa sehemu ya <b>Import File</b></div>
+<div class="step"><b>Step 4:</b> Chagua file ulilotumiwa kwenye simu yako</div>
+<div class="step"><b>Step 5:</b> Subiri file iingie, kisha gusa <b>Connect</b></div>
+</div>
+
+<div class="card">
+<h2>🛠️ Tutorial 2: Play Store Haifunguki</h2>
+<div class="step"><b>Step 1:</b> Weka Date & Time iwe Automatic</div>
+<div class="step"><b>Step 2:</b> Nenda Settings &gt; Apps &gt; Google Play Store</div>
+<div class="step"><b>Step 3:</b> Gusa Clear Cache, kisha fungua tena</div>
+<div class="step"><b>Note:</b> Android 4.4.4 Play Store haifanyi kazi tena</div>
+</div>
+
+<div class="card">
+<h2>📶 Tutorial 3: Kuangalia eSIM iPhone</h2>
+<div class="step"><b>Step 1:</b> Nenda Settings &gt; General &gt; About</div>
+<div class="step"><b>Step 2:</b> Tafuta <b>EID</b></div>
+<div class="step"><b>Step 3:</b> Ukiiona EID = ina eSIM ✅</div>
+<div class="step"><b>Step 4:</b> Usipoiona = haina eSIM ❌</div>
+<div class="step"><b>Note:</b> iPhone X haina eSIM, ilianza XS na XR</div>
+</div>
+
+<a class="download" href="#">⬇️ DOWNLOAD APK</a>
+https://vpn.playsmarty.uk/download
+
+<p>🔔 SUBSCRIBE 🔔<br>✨ Usikose Updates ✨</p>
+
+</body>
+</html>
